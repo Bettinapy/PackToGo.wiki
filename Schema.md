@@ -12,7 +12,7 @@
 | id            | number   | not null, primary key     |
 | handle        | string   | not null                  |
 | email         | string   | not null, indexed, unique |
-| role._id     | number   | not null, indexed         |
+| role_id     | number   | not null, indexed         |
 | password_digest| string  | not null                  |
 | created_at    | datetime | not null                  |
 | updated_at    | datetime | not null                  |
