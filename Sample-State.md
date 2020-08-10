@@ -1,4 +1,4 @@
-# MongoD Schema
+# MongoDB Schema
 ## `user_types` (user type??)
 | column name   | data type| details                   |
 | ------------- |:--------:| -------------------------:|
