@@ -1,12 +1,12 @@
 # MongoDB Schema
-## `user_types` (user type??)
+## `user_types` ?
 | column name   | data type| details                   |
 | ------------- |:--------:| -------------------------:|
 | id            | integer  | not null, primary key     |
 | user_type     | string   | not null, indexed, unique |
 * index on user_type, unique: true
 
-## `users` (user type??)
+## `users` 
 | column name   | data type| details                   |
 | ------------- |:--------:| -------------------------:|
 | id            | integer  | not null, primary key     |
