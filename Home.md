@@ -53,13 +53,14 @@ Brandon Kim
 * CSS
 
 ### August 10
-* hosting on Heroku - All
 * MongoDB - George
-* Initiate application 
-* User auth
+* Initiate application - All
+* User auth backend: Model, Validation, Routes - George (Research on update and delete action - Yuan)
+* User auth frontend: Design Layout, Util, Action, Reducers, Component - Brandon (Yuan support) 
 
 ### August 11
 * User auth
+* hosting on Heroku - All
 * Post
 
 ### August 12
