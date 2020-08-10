@@ -6,7 +6,7 @@
 | id            | number   | not null, primary key     |
 | handle        | string   | not null                  |
 | email         | string   | not null, indexed, unique |
-| role          | string   | not null, indexed         |
+| role          | string   | not null                  |
 | passwordDigest| string   | not null                  |
 | createdAt     | datetime | not null                  |
 | updatedAt     | datetime | not null                  |
