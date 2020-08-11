@@ -17,13 +17,15 @@
 | column name   | data type| details                   |
 | ------------- |:--------:| -------------------------:|
 | id            | number   | not null, primary key     |
-| carrier_id    | integer  | not null, indexed         |
+| carrierId     | number   | not null, indexed         |
 | origin        | string   | not null                  |
 | destination   | string   | not null                  |
+| date          | date     | not null                  |
 | transportation| string   | not null                  |
-| fee           | integer  | not null                  |
-| max_weight    | integer  | not null                  |
+| fee           | number   | not null                  |
+| description   | string   | not null                  |
+| maxWeight     | number   | not null                  |
 | createdAt     | datetime | not null                  |
 | updatedAt     | datetime | not null                  |
-* index on `carrier_id`
-* `carrier_id` refers to `users`
+* index on `carrierId`
+* `carrierId` refers to `users`
