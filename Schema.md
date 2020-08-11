@@ -23,7 +23,7 @@
 | travelDate    | date     | not null                  |
 | transportation| string   | not null                  |
 | fee           | number   | not null                  |
-| description   | string   | not null                  |
+| parcelContents| string   | not null                  |
 | maxWeight     | number   | not null                  |
 | createdAt     | datetime | not null                  |
 | updatedAt     | datetime | not null                  |
