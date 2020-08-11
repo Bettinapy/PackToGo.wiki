@@ -2,6 +2,6 @@
 
 * [Proposal](https://github.com/Bettinapy/PackToGo/wiki/Proposal)
 * [Schema](https://github.com/Bettinapy/PackToGo/wiki/Schema)
-* [Sample JSON](https://github.com/Bettinapy/PackToGo/wiki/Sample-JSON)
+* [Sample State](https://github.com/Bettinapy/PackToGo/wiki/Sample-State)
 * [Frontend Routes](https://github.com/Bettinapy/PackToGo/wiki/Frontend-Routes)
 * [Backend Routes](https://github.com/Bettinapy/PackToGo/wiki/Backend-Routes)
