@@ -13,3 +13,12 @@ Render the following routes between `Header` and `Footer`:
   * `SignupForm`
 * `/users/login`
   * `LoginForm`
+* `/carrier_posts/create`
+  * `CarrierPostForm`
+* `/carrier_posts/edit`
+  * `CarrierPostForm`
+* `/carrier_posts/:carrierPostId`
+  * `CarrierPostShow`
+* `/carrier_posts`
+  * `CarrierPostIndex`
+    * `CarrierPostIndexItem`
