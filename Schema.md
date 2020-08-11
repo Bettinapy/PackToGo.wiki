@@ -4,7 +4,7 @@
 | column name   | data type| details                   |
 | ------------- |:--------:| -------------------------:|
 | id            | number   | not null, primary key     |
-| handle        | string   | not null                  |
+| handle        | string   | not null, unique          |
 | email         | string   | not null, indexed, unique |
 | role          | string   | not null                  |
 | passwordDigest| string   | not null                  |
