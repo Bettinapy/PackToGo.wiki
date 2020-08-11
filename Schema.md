@@ -20,7 +20,7 @@
 | carrierId     | number   | not null, indexed         |
 | origin        | string   | not null                  |
 | destination   | string   | not null                  |
-| date          | date     | not null                  |
+| travelDate    | date     | not null                  |
 | transportation| string   | not null                  |
 | fee           | number   | not null                  |
 | description   | string   | not null                  |
