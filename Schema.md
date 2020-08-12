@@ -29,3 +29,17 @@
 | updatedAt     | datetime | not null                  |
 * index on `carrierId`
 * `carrierId` refers to `users`
+
+## `shipper_posts` 
+| column name   | data type| details                   |
+| ------------- |:--------:| -------------------------:|
+| id            | number   | not null, primary key     |
+| shipperId     | number   | not null, indexed         |
+| origin        | string   | not null                  |
+| destination   | string   | not null                  |
+| parcelContents| string   | not null                  |
+| maxWeight     | number   | not null                  |
+| createdAt     | datetime | not null                  |
+| updatedAt     | datetime | not null                  |
+* index on `shipperrId`
+* `shipperId` refers to `users`
