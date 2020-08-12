@@ -41,5 +41,17 @@
 | maxWeight     | number   | not null                  |
 | createdAt     | datetime | not null                  |
 | updatedAt     | datetime | not null                  |
-* index on `shipperrId`
+* index on `shipperId`
 * `shipperId` refers to `users`
+
+## `bookings` 
+| column name   | data type| details                   |
+| ------------- |:--------:| -------------------------:|
+| id            | number   | not null, primary key     |
+| shipperId     | number   | not null                  |
+| carrierId     | number   | not null                  |
+| carrierPostId | number   | not null                  |
+| parcelContents| string   | not null                  |
+| createdAt     | datetime | not null                  |
+| updatedAt     | datetime | not null                  |
+* `shipperId` & `carrierId` refers to `users`
